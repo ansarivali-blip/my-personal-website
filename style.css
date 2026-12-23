@@ -1,0 +1,40 @@
+body {
+    background-color: lightblue;
+}
+
+h1 {
+    color: red;
+}
+
+#about {
+    color: darkblue;
+}
+
+.project-card {
+    background-color: white;
+    color: orange;
+    border: 2px solid gray;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.project-card.featured {
+    background-color: lightyellow;
+    border: 2px solid darkblue;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.project-card h3 {
+    color: darkblue;
+    font-size: 22px;
+}
+
+#projects p {
+    color: black;
+}
+
+#projects .project-card p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.5;
+}
